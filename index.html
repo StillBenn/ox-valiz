@@ -12,14 +12,14 @@
 <meta property="og:description" content="Valizi her yönden çevirin, yakınlaşıp inceleyin.">
 <meta property="og:image" content="https://larisel.com/ox-valiz/img/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='8' width='18' height='20' rx='4' fill='%231B4438'/%3E%3Cpath d='M12 8V4h8v4' fill='none' stroke='%23222' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="img/first-m.webp?v=17" media="(max-width:860px) and (min-height:521px)" fetchpriority="high">
-<link rel="preload" as="image" href="img/first-d.webp?v=17" media="(min-width:861px), (max-height:520px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/first-m.webp?v=18" media="(max-width:860px) and (min-height:521px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/first-d.webp?v=18" media="(min-width:861px), (max-height:520px)" fetchpriority="high">
 <link rel="preload" href="fonts/ox-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ox-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="js/app.js?v=17" fetchpriority="low">
+<link rel="modulepreload" href="js/app.js?v=18" fetchpriority="low">
 <script>
 // the picture has the line to itself; the model follows the moment it is in
-window.__model = new Promise((go) => { let on; window.__next = () => { if (!on) { on = 1; go(fetch('model/voyage-m.bin?v=17')); } }; }); window.__model.catch(() => {}); setTimeout(window.__next, 2500);
+window.__model = new Promise((go) => { let on; window.__next = () => { if (!on) { on = 1; go(fetch('model/voyage-m.bin?v=18')); } }; }); window.__model.catch(() => {}); setTimeout(window.__next, 2500);
 window.__fit = (W, H) => { const v = Math.tan(Math.PI / 15), room = W <= 860 && H > 520 ? (H - 252) / H * .9 : .82; return Math.max(101 / (2 * v * room), 62 / (2 * v * W / H * .86)); };
 </script>
 <style>
@@ -76,10 +76,10 @@ header,main{opacity:0}.in header,.in main{opacity:1;transition:opacity .45s ease
 <div id="stage"><!--first--><img id="first" alt="" fetchpriority="high"><script>
 // nothing is shown until the sharp picture and the lettering are ready, then the whole page appears at once
 (() => { const i = document.getElementById('first'), s = i.parentNode, m = innerWidth <= 860 && innerHeight > 520, P = m ? [383.4874, 331.7612] : [386.3152, 289.7364];
-  const show = () => { document.body.classList.add('in'); __next(); setTimeout(() => import('./js/app.js?v=17'), 480); };          // the viewer starts after the fade, so nothing competes with it
+  const show = () => { document.body.classList.add('in'); __next(); setTimeout(() => import('./js/app.js?v=18'), 480); };          // the viewer starts after the fade, so nothing competes with it
   if (/[?&]view=/.test(location.search)) { i.remove(); return show(); }
   const f = () => { const W = s.clientWidth, H = s.clientHeight, k = H / __fit(W, H); i.style.width = P[0] * k + 'px'; i.style.height = P[1] * k + 'px'; i.style.top = H / 2 - (m ? 70 : 0) + 'px'; };
-  f(); addEventListener('resize', f); i.src = `img/first-${m ? 'm' : 'd'}.webp?v=17`;
+  f(); addEventListener('resize', f); i.src = `img/first-${m ? 'm' : 'd'}.webp?v=18`;
   Promise.race([Promise.all([i.decode(), document.fonts.load('600 20px Inter', 'aş')]), new Promise((r) => setTimeout(r, 4000))]).then(show, show); })();
 </script><!--/first--><canvas id="c" tabindex="0" role="img" aria-label="NASA U.S. Voyage valizin döndürülebilen 3B modeli. Ok tuşlarıyla çevirin, artı ve eksi ile yakınlaşın."></canvas></div>
 <div class="name"><h1>NASA U.S. Voyage</h1><p class="hint">Sürükleyerek her yöne çevirin, yakınlaşıp inceleyin.</p></div>
