@@ -14,10 +14,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='8' width='18' height='20' rx='4' fill='%231B4438'/%3E%3Cpath d='M12 8V4h8v4' fill='none' stroke='%23222' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preload" href="../fonts/ox-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ox-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="js/voyage.js?v=2" fetchpriority="low">
-<link rel="preload" href="model/voyage.bin?v=2" as="fetch" crossorigin>
+<link rel="modulepreload" href="js/voyage.js?v=3" fetchpriority="low">
+<link rel="preload" href="model/voyage.bin?v=3" as="fetch" crossorigin>
 <script>
-window.__model = fetch('model/voyage.bin?v=2'); window.__model.catch(() => {});
+window.__model = fetch('model/voyage.bin?v=3'); window.__model.catch(() => {});
 window.__fit = (W, H) => { const v = Math.tan(Math.PI / 15), m = W <= 860 && H > 520, room = m ? (H - 300) / H * .92 : .74; return Math.max(58 / (2 * v * room), 50 / (2 * v * W / H * (m ? .84 : .6))); };
 </script>
 <style>
@@ -88,6 +88,14 @@ header,main{opacity:0}.in header,.in main{opacity:1;transition:opacity .45s ease
 @media(prefers-reduced-motion:reduce){.dot i:after{animation:none;transform:scale(1.8);opacity:.5}}
 .colors{flex-wrap:wrap;width:332px}.colors button{width:36px;height:36px}.colors button:before{width:24px;height:24px}.wide .name h1,.wide .name .hint{opacity:0}.wide [data-act]:not([data-act=ic]):not(.dot),.wide [data-view]{opacity:.4;pointer-events:none}
 @media(max-width:860px){.colors{flex-wrap:nowrap;width:auto;overflow-x:auto;scrollbar-width:none;margin-right:-18px}.colors button{flex:0 0 40px;height:44px}.colors span{display:none}}
+#dims{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}.sized #dims{opacity:1;visibility:visible;transition-delay:.5s}
+#dims svg{position:absolute;width:100%;height:100%;overflow:visible}#dims path{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round}
+#dims b{position:absolute;left:0;top:0;padding:5px 11px;border-radius:9px;background:#fff;box-shadow:0 1px 3px rgba(22,33,29,.14),0 4px 14px rgba(22,33,29,.08);font-weight:600;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sizes{display:none}.sized .sizes{display:flex}.sizes button{min-height:48px;min-width:84px;line-height:1.2}.sizes small{display:block;margin-top:2px;font-size:12px;font-weight:500;opacity:.82}
+@media(max-width:1280px){.sized .acts{display:none}}
+.busy #size{opacity:.45;pointer-events:none}.wide #size{opacity:.4;pointer-events:none}
+@media(max-width:860px){.views button{padding:0 11px}.sized .acts{display:none}.sized .name h1,.sized .name .hint{opacity:0}.busy .name{opacity:0!important;pointer-events:none}}
+@media(prefers-reduced-motion:reduce){.sized #dims{transition-delay:0s}}
 </style>
 </head>
 <body>
@@ -96,9 +104,10 @@ header,main{opacity:0}.in header,.in main{opacity:1;transition:opacity .45s ease
 <div id="stage"><canvas id="c" tabindex="0" role="img" aria-label="NASA U.S. Voyage valizin döndürülebilen 3B modeli. Ok tuşlarıyla çevirin, artı ve eksi ile yakınlaşın."></canvas></div>
 <div id="dots">
  <button class="dot" data-act="kilit" data-p="18.1,42.5,-4.45" data-n="1,0,0" aria-label="Şifre dönsün ve kilit açılsın"><i></i><b>Şifre</b></button>
- <button class="dot" data-act="cekcek" data-p="0,53.9,-9.6" data-n="0,.75,-.66" aria-label="Çekçek parçalara ayrılsın, birleşsin, yukarı kalksın"><i></i><b>Çekçek</b></button>
+ <button class="dot" data-act="cekcek" data-p="0,53.9,-9.6" data-n="0,.75,-.66" aria-label="Çekçek iki kademede yükselsin, parçalara ayrılsın, birleşsin"><i></i><b>Çekçek</b></button>
  <button class="dot" data-act="teker" data-p="15.8,3.2,10.1" data-n=".25,0,.97" aria-label="Teker parçalara ayrılsın, birleşsin, dönsün"><i></i><b>Teker</b></button>
 </div>
+<div id="dims" aria-live="polite"><svg aria-hidden="true"><path/><path/><path/></svg><b></b><b></b><b></b></div>
 <div class="name"><h1>NASA U.S. Voyage</h1><p class="hint">Parlayan noktalara dokunun, sürükleyerek çevirin.</p>
  <div class="colors" role="group" aria-label="Gövde rengi"><button data-color="fistik" aria-pressed="false" aria-label="Fıstık yeşili"></button><button data-color="fusya" aria-pressed="false" aria-label="Fuşya"></button><button data-color="kum" aria-pressed="false" aria-label="Kum beji"></button><button data-color="zumrut" aria-pressed="false" aria-label="Koyu yeşil"></button><button data-color="kirmizi" aria-pressed="false" aria-label="Kırmızı"></button><button data-color="lila" aria-pressed="false" aria-label="Lila"></button><button data-color="fume" aria-pressed="false" aria-label="Füme"></button><button data-color="bordo" aria-pressed="false" aria-label="Bordo"></button><button data-color="buz" aria-pressed="false" aria-label="Buz mavisi"></button><button data-color="lacivert" aria-pressed="false" aria-label="Saks lacivert"></button><button data-color="adacayi" aria-pressed="false" aria-label="Adaçayı"></button><button data-color="mor" aria-pressed="false" aria-label="Mor"></button><button data-color="pembe" aria-pressed="false" aria-label="Pembe"></button><button data-color="petrol" aria-pressed="false" aria-label="Petrol mavisi"></button><button data-color="mercan" aria-pressed="false" aria-label="Mercan"></button><button data-color="siyah" aria-pressed="false" aria-label="Siyah"></button><button data-color="sari" aria-pressed="false" aria-label="Sarı"></button><button data-color="turkuaz" aria-pressed="true" aria-label="Turkuaz"></button><span id="cname">Turkuaz</span></div>
 </div>
@@ -107,11 +116,12 @@ header,main{opacity:0}.in header,.in main{opacity:1;transition:opacity .45s ease
   <button id="out" class="ic" aria-label="Uzaklaş"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9h12"/></svg></button>
   <button id="in" class="ic" aria-label="Yakınlaş"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9h12M9 3v12"/></svg></button>
  </div>
- <div class="views" role="group" aria-label="Hareketler"><button data-act="kilit"><span>Şifreyi aç</span></button><button data-act="cekcek"><span>Çekçek</span></button><button data-act="teker"><span>Teker</span></button><button data-act="ic"><span>İçini aç</span></button></div>
- <div class="views" role="group" aria-label="Yakından bak"><button data-view="genel" aria-pressed="true">Ön</button><button data-view="arka" aria-pressed="false">Arka</button><button data-view="rozet" aria-pressed="false">Gövde</button><button data-view="alt" aria-pressed="false">Taban</button></div>
+ <div class="views sizes" role="group" aria-label="Valiz boyu"><button data-size="kabin" aria-pressed="false">Kabin<small>2,5 kg</small></button><button data-size="orta" aria-pressed="false">Orta<small>3,1 kg</small></button><button data-size="buyuk" aria-pressed="false">Büyük<small>3,8 kg</small></button></div>
+ <div class="views acts" role="group" aria-label="Hareketler"><button data-act="kilit"><span>Şifreyi aç</span></button><button data-act="cekcek"><span>Çekçek</span></button><button data-act="teker"><span>Teker</span></button><button data-act="ic"><span>Valizi aç</span></button></div>
+ <div class="views" role="group" aria-label="Yakından bak"><button data-view="genel" aria-pressed="true">Ön</button><button data-view="arka" aria-pressed="false">Arka</button><button data-view="rozet" aria-pressed="false">Gövde</button><button data-view="alt" aria-pressed="false">Taban</button><button id="size" aria-pressed="false">Ölçüler</button></div>
 </div>
 </main>
-<script type="module" src="js/voyage.js?v=2"></script>
+<script type="module" src="js/voyage.js?v=3"></script>
 <script>document.fonts.load('600 20px Inter','aş').finally(() => document.body.classList.add('in'))</script>
 </body>
 </html>
