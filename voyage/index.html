@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F5F6F5">
+<title>NASA U.S. Voyage | 3B valiz | OX Luggage</title>
+<meta name="description" content="OX Luggage NASA U.S. Voyage valizini her yönden çevirin, yakınlaşıp inceleyin.">
+<meta property="og:title" content="NASA U.S. Voyage | 3B valiz | OX Luggage">
+<meta property="og:description" content="Valizi her yönden çevirin, yakınlaşıp inceleyin.">
+<meta property="og:image" content="https://larisel.com/ox-valiz/voyage/img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='8' width='18' height='20' rx='4' fill='%231B4438'/%3E%3Cpath d='M12 8V4h8v4' fill='none' stroke='%23222' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/ox-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/ox-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="js/voyage.js?v=1" fetchpriority="low">
+<link rel="preload" href="model/voyage.bin?v=1" as="fetch" crossorigin>
+<script>
+window.__model = fetch('model/voyage.bin?v=1'); window.__model.catch(() => {});
+window.__fit = (W, H) => { const v = Math.tan(Math.PI / 15), m = W <= 860 && H > 520, room = m ? (H - 300) / H * .92 : .74; return Math.max(58 / (2 * v * room), 50 / (2 * v * W / H * (m ? .84 : .6))); };
+</script>
+<style>
+@font-face{font-family:Inter;src:url(../fonts/ox-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:Inter;src:url(../fonts/ox-latin.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--ink:#16211D;--soft:#465350;--line:#D9DEDB;--deep:#1B4438;--paper:#F5F6F5}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);font:400 15px/1.45 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(90% 75% at 50% 46%,#FDFDFD 0,#F8F9F8 52%,#EDEFEE 100%)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+header{position:fixed;z-index:3;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:22px 32px;pointer-events:none}
+.mark{font-weight:700;letter-spacing:.2em;font-size:15px}
+#stage{position:fixed;inset:0}
+#c{width:100%;height:100%;display:block;touch-action:none;cursor:grab;opacity:0;outline-offset:-6px}
+#c:active{cursor:grabbing}
+.ready #c{opacity:1}
+.name{position:fixed;z-index:2;left:32px;bottom:34px;pointer-events:none}
+h1{font-weight:600;font-size:clamp(26px,2.7vw,40px);line-height:1.08;letter-spacing:-.025em}
+.mark{padding:7px 12px;margin:-7px -12px;border-radius:10px;transition:background .3s}
+.near .mark{background:rgba(250,251,250,.72);backdrop-filter:blur(12px)}
+.name{transition:opacity .35s}.near .name{opacity:0}
+.hint{margin-top:10px;color:var(--soft);max-width:30ch}
+.tools{position:fixed;z-index:3;right:32px;bottom:34px;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.views{position:relative;display:flex;gap:2px;padding:4px;border-radius:14px;background:rgba(255,255,255,.82);box-shadow:0 1px 2px rgba(22,33,29,.06),0 6px 20px rgba(22,33,29,.045);backdrop-filter:blur(10px)}
+.views button{min-height:40px;padding:0 15px;border-radius:10px;color:var(--soft);font-size:14px;font-weight:500;white-space:nowrap;transition:background .2s,color .2s}
+.views button:hover{color:var(--ink);background:#EEF1EF}
+.views button[aria-pressed=true]{background:var(--deep);color:#F4F7F5}
+.row{display:flex;gap:8px}
+.row button{min-height:44px;min-width:44px;padding:0 16px;border-radius:12px;background:rgba(255,255,255,.82);box-shadow:0 1px 2px rgba(22,33,29,.06),0 6px 20px rgba(22,33,29,.045);font-weight:500;font-size:14px;transition:background .2s}
+.row button:hover{background:#fff}
+.row .ic{padding:0;display:grid;place-items:center}
+svg{display:block}
+header,main{opacity:0}.in header,.in main{opacity:1;transition:opacity .45s ease}
+.mix #stage{isolation:isolate}.mix #c,.mix #first{mix-blend-mode:plus-lighter;transition:opacity .5s linear}.mix.ready #first{opacity:0}
+#first{position:absolute;left:50%;transform:translate(-50%,-50%);max-width:none;pointer-events:none}
+.nogl .tools,.nogl .hint,.nogl #c{display:none}
+@media(max-width:860px){
+ header{padding:16px 18px}
+ .name{left:18px;right:18px;bottom:auto;top:calc(100% - 186px - env(safe-area-inset-bottom))}
+ h1{font-size:22px}.hint{margin-top:4px;font-size:13px;max-width:none}
+ .tools{left:0;right:0;bottom:calc(16px + env(safe-area-inset-bottom));align-items:stretch;gap:10px}
+ .views{overflow-x:auto;margin:0 18px;scrollbar-width:none}.views::-webkit-scrollbar{display:none}
+ .views button{flex:1 0 auto;min-height:44px}
+ .row{padding:0 18px}.row #trolley{flex:1}
+}
+@media(max-height:520px) and (min-width:560px){.hint{display:none}.name{bottom:18px;top:auto}.tools{bottom:14px;left:auto;right:18px}#stage{inset:0}.views{margin:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hint{max-width:34ch}
+#dots{position:fixed;inset:0;pointer-events:none;z-index:2}
+.dot{position:absolute;left:-22px;top:-22px;width:44px;height:44px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.dot.on{opacity:1;visibility:visible;pointer-events:auto}
+.dot i{position:absolute;inset:14px;border-radius:50%;background:#fff;box-shadow:0 0 0 1.5px rgba(22,33,29,.22),0 0 14px 5px rgba(255,255,255,.85),0 2px 6px rgba(22,33,29,.3)}
+.dot i:after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.95),0 0 12px 3px rgba(255,255,255,.75);animation:pulse 2.4s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.95}80%,100%{transform:scale(2.7);opacity:0}}
+.dot b{position:absolute;left:38px;top:50%;transform:translate(-4px,-50%);padding:5px 10px;border-radius:9px;background:rgba(255,255,255,.9);color:var(--ink);font-weight:600;font-size:13px;opacity:0;transition:.25s;white-space:nowrap;pointer-events:none}
+@media(hover:hover){.dot:hover b{opacity:1;transform:translate(0,-50%)}}.dot:focus-visible b{opacity:1}
+.near #dots{opacity:1}
+.colors{display:flex;align-items:center;gap:4px;margin:18px 0 0 -8px;pointer-events:auto}
+.colors button{width:44px;height:44px;display:grid;place-items:center}
+.colors button:before{content:"";width:26px;height:26px;border-radius:50%;background:var(--c);box-shadow:inset 0 1px 2px rgba(255,255,255,.35),0 0 0 1px rgba(22,33,29,.12);transition:box-shadow .2s}
+.colors button[aria-pressed=true]:before{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
+.colors span{margin-left:8px;color:var(--soft);font-size:14px;font-weight:500}
+.near .name{opacity:1}.near .name h1,.near .name .hint{opacity:0}.name h1,.name .hint{transition:opacity .35s}
+.busy .views [data-act]{opacity:.45;pointer-events:none}.views button{transition:background .2s,color .2s,opacity .2s}
+@media(max-width:860px){.name{top:auto;bottom:calc(184px + env(safe-area-inset-bottom))}.colors{margin:6px 0 0 -9px;gap:0}.row{position:fixed;right:0;top:14px}.tools .views{margin:0 18px}}
+@media(max-height:520px) and (min-width:560px){.colors{margin-top:4px}}
+@media(prefers-reduced-motion:reduce){.dot i:after{animation:none;transform:scale(1.8);opacity:.5}}
+.colors{flex-wrap:wrap;width:332px}.colors button{width:36px;height:36px}.colors button:before{width:24px;height:24px}.wide .name h1,.wide .name .hint{opacity:0}.wide [data-act]:not([data-act=ic]):not(.dot),.wide [data-view]{opacity:.4;pointer-events:none}
+@media(max-width:860px){.colors{flex-wrap:nowrap;width:auto;overflow-x:auto;scrollbar-width:none;margin-right:-18px}.colors button{flex:0 0 40px;height:44px}.colors span{display:none}}
+</style>
+</head>
+<body>
+<header><div class="mark">OX LUGGAGE</div></header>
+<main>
+<div id="stage"><canvas id="c" tabindex="0" role="img" aria-label="NASA U.S. Voyage valizin döndürülebilen 3B modeli. Ok tuşlarıyla çevirin, artı ve eksi ile yakınlaşın."></canvas></div>
+<div id="dots">
+ <button class="dot" data-act="kilit" data-p="18.1,42.5,-4.45" data-n="1,0,0" aria-label="Şifre dönsün ve kilit açılsın"><i></i><b>Şifre</b></button>
+ <button class="dot" data-act="cekcek" data-p="0,53.9,-9.6" data-n="0,.75,-.66" aria-label="Çekçek parçalara ayrılsın, birleşsin, yukarı kalksın"><i></i><b>Çekçek</b></button>
+ <button class="dot" data-act="teker" data-p="15.8,3.2,10.1" data-n=".25,0,.97" aria-label="Teker parçalara ayrılsın, birleşsin, dönsün"><i></i><b>Teker</b></button>
+</div>
+<div class="name"><h1>NASA U.S. Voyage</h1><p class="hint">Parlayan noktalara dokunun, sürükleyerek çevirin.</p>
+ <div class="colors" role="group" aria-label="Gövde rengi"><button data-color="fistik" aria-pressed="false" aria-label="Fıstık yeşili"></button><button data-color="fusya" aria-pressed="false" aria-label="Fuşya"></button><button data-color="kum" aria-pressed="false" aria-label="Kum beji"></button><button data-color="zumrut" aria-pressed="false" aria-label="Koyu yeşil"></button><button data-color="kirmizi" aria-pressed="false" aria-label="Kırmızı"></button><button data-color="lila" aria-pressed="false" aria-label="Lila"></button><button data-color="fume" aria-pressed="false" aria-label="Füme"></button><button data-color="bordo" aria-pressed="false" aria-label="Bordo"></button><button data-color="buz" aria-pressed="false" aria-label="Buz mavisi"></button><button data-color="lacivert" aria-pressed="false" aria-label="Saks lacivert"></button><button data-color="adacayi" aria-pressed="false" aria-label="Adaçayı"></button><button data-color="mor" aria-pressed="false" aria-label="Mor"></button><button data-color="pembe" aria-pressed="false" aria-label="Pembe"></button><button data-color="petrol" aria-pressed="false" aria-label="Petrol mavisi"></button><button data-color="mercan" aria-pressed="false" aria-label="Mercan"></button><button data-color="siyah" aria-pressed="false" aria-label="Siyah"></button><button data-color="sari" aria-pressed="false" aria-label="Sarı"></button><button data-color="turkuaz" aria-pressed="true" aria-label="Turkuaz"></button><span id="cname">Turkuaz</span></div>
+</div>
+<div class="tools">
+ <div class="row">
+  <button id="out" class="ic" aria-label="Uzaklaş"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9h12"/></svg></button>
+  <button id="in" class="ic" aria-label="Yakınlaş"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9h12M9 3v12"/></svg></button>
+ </div>
+ <div class="views" role="group" aria-label="Hareketler"><button data-act="kilit"><span>Şifreyi aç</span></button><button data-act="cekcek"><span>Çekçek</span></button><button data-act="teker"><span>Teker</span></button><button data-act="ic"><span>İçini aç</span></button></div>
+ <div class="views" role="group" aria-label="Yakından bak"><button data-view="genel" aria-pressed="true">Ön</button><button data-view="arka" aria-pressed="false">Arka</button><button data-view="rozet" aria-pressed="false">Gövde</button><button data-view="alt" aria-pressed="false">Taban</button></div>
+</div>
+</main>
+<script type="module" src="js/voyage.js?v=1"></script>
+<script>document.fonts.load('600 20px Inter','aş').finally(() => document.body.classList.add('in'))</script>
+</body>
+</html>
