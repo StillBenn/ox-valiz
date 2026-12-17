@@ -17,7 +17,7 @@
 <link rel="modulepreload" href="js/voyage.js?v=14" fetchpriority="low">
 <link rel="preload" href="model/pp.bin?v=7" as="fetch" crossorigin>
 <script>
-window.__sizes = { kabin: { d: [35, 55, 22], fit: 1.17 }, orta: { d: [46, 68, 26], fit: 1.25 }, buyuk: { d: [52, 79, 30], fit: 1.35 } };
+window.__sizes = { kabin: { d: [35, 55, 22], fit: 1.17 }, orta: { d: [46, 68, 26], fit: 1.25 }, buyuk: { d: [52, 75, 30], fit: 1.33 } };
 window.__views = { rozet: { az: 20, el: 5, t: [8, 25.5, 10.5], tm: [10, 24, 10.5], d: 74, w: 1.15, wm: 1.15 } };
 window.__model = fetch('model/pp.bin?v=7'); window.__model.catch(() => {});
 window.__fit = (W, H) => { const v = Math.tan(Math.PI / 15), m = W <= 860 && H > 520, room = m ? (H - 404) / H * .95 : .74; return Math.max(58 / (2 * v * room), 50 / (2 * v * W / H * (m ? .84 : .6))); };
