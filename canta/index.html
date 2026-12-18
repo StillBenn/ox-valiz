@@ -15,7 +15,7 @@
 <link rel="preload" href="../fonts/ox-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ox-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="modulepreload" href="js/voyage.js?v=17" fetchpriority="low">
-<link rel="preload" href="model/canta.bin?v=3" as="fetch" crossorigin>
+<link rel="preload" href="model/canta.bin?v=4" as="fetch" crossorigin>
 <script>
 window.__sizes = { canta: { d: [31, 24, 18], fit: innerWidth > 860 ? 1.2 : 1.36 } };
 window.__kit = {
@@ -31,7 +31,7 @@ window.__views = {
   acik: { az: 24, el: 40, t: [0, 3, 0], d: 150, w: 1.1 }, bolme: { az: 16, el: 52, t: [0, 4, 3], d: 138, w: 1.02 }, asilir: { az: 30, el: 9, t: [0, 35, 0], d: 210, w: .8 }, klips: { az: 70, el: 14, t: [14, 17, 2], d: 62, w: 1 },
   bant: { az: 214, el: 22, t: [0, 69, -8], d: 98, w: 1.05 }, lastik: { az: 214, el: 20, t: [-1, 12, -8], d: 74, w: 1.1 }, takim: { az: 32, el: 11, t: [0, 50, 0], d: 330, w: .74 }, gecis: { az: 208, el: 18, t: [0, 76, -6], tm: [0, 72, -6], d: 224, w: .74 },
 };
-window.__model = fetch('model/canta.bin?v=3'); window.__model.catch(() => {});
+window.__model = fetch('model/canta.bin?v=4'); window.__model.catch(() => {});
 window.__fit = (W, H) => { const v = Math.tan(Math.PI / 15), m = W <= 860 && H > 520, room = m ? (H - 404) / H * .95 : .6; return Math.max(27 / (2 * v * room), 38 / (2 * v * W / H * (m ? .9 : .56))); };
 </script>
 <style>
