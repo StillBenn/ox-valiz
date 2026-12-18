@@ -14,24 +14,24 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='8' width='18' height='20' rx='4' fill='%231B4438'/%3E%3Cpath d='M12 8V4h8v4' fill='none' stroke='%23222' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preload" href="../fonts/ox-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/ox-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="modulepreload" href="js/voyage.js?v=15" fetchpriority="low">
-<link rel="preload" href="model/canta.bin?v=1" as="fetch" crossorigin>
+<link rel="modulepreload" href="js/voyage.js?v=16" fetchpriority="low">
+<link rel="preload" href="model/canta.bin?v=2" as="fetch" crossorigin>
 <script>
 window.__sizes = { canta: { d: [31, 24, 18], fit: innerWidth > 860 ? 1.2 : 1.36 } };
 window.__kit = {
-  box: [31, 24, 18], tall: 27, home: { az: 33, el: 13, t: [0, 12.2, 0], fit: 1 }, big: ['aski_tak', 'valize_tak'], clip: { aski: 'aski_tak', lastik: 'lastik_esnet', valiz: 'valize_tak' },
+  box: [31, 24, 18], tall: 27, home: { az: 33, el: 13, t: [0, 11.8, 0], fit: 1 }, big: ['aski_tak', 'valize_tak', 'valizden_cikar'], clip: { aski: 'aski_tak', lastik: 'lastik_esnet', valiz: 'valize_tak' },
   story: {      // [ms before the part moves, first view, then: ms, view, flight ms]
     canta_ac: [350, 'ust', [2300, 'acik', 1900], [5700, 'bolme', 1500], [8900, 'acik', 1300]], canta_kapat: [150, 'bolme', [2500, 'acik', 1300], [6100, 'genel', 1900]],
     aski_tak: [500, 'asilir', [1250, 'klips', 900], [2500, 'asilir', 1300], [7000, 'klips', 900], [8400, 'genel', 1300]], lastik_esnet: [950, 'lastik', [3700, 'arka', 1500]],
-    valize_tak: [100, 'takim', [1900, 'gecis', 1100], [3250, 'bant', 1100], [5500, 'cekis', 1500], [8500, 'gecis', 1300], [10600, 'takim', 1300], [12200, 'genel', 1500]],
+    valize_tak: [100, 'takim', [1900, 'gecis', 1100], [3250, 'bant', 1100], [5900, 'takim', 1900]], valizden_cikar: [300, 'takim', [2400, 'genel', 1700]],
   },
 };
 window.__views = {
   arka: { az: 207, el: 15, t: [0, 12.2, 0], fit: 1 }, alt: { az: 24, el: -50, t: [0, 10, 0], fit: 1 }, rozet: { az: 14, el: 5, t: [2.4, 12.6, 8], d: 42, w: 1.1 }, ust: { az: 30, el: 34, t: [0, 13, 0], fit: 1.02 },
   acik: { az: 24, el: 40, t: [0, 3, 0], d: 150, w: 1.1 }, bolme: { az: 16, el: 52, t: [0, 4, 3], d: 138, w: 1.02 }, asilir: { az: 30, el: 9, t: [0, 35, 0], d: 210, w: .8 }, klips: { az: 70, el: 14, t: [14, 17, 2], d: 62, w: 1 },
-  bant: { az: 214, el: 22, t: [0, 69, -8], d: 98, w: 1.05 }, lastik: { az: 214, el: 20, t: [-1, 12, -8], d: 74, w: 1.1 }, takim: { az: 32, el: 11, t: [0, 50, 0], d: 330, w: .74 }, gecis: { az: 208, el: 18, t: [0, 76, -6], tm: [0, 72, -6], d: 224, w: .74 }, cekis: { az: 118, el: 8, t: [0, 48, -8], tm: [0, 48, -14], d: 340, w: .95, wm: 1.06 },
+  bant: { az: 214, el: 22, t: [0, 69, -8], d: 98, w: 1.05 }, lastik: { az: 214, el: 20, t: [-1, 12, -8], d: 74, w: 1.1 }, takim: { az: 32, el: 11, t: [0, 50, 0], d: 330, w: .74 }, gecis: { az: 208, el: 18, t: [0, 76, -6], tm: [0, 72, -6], d: 224, w: .74 },
 };
-window.__model = fetch('model/canta.bin?v=1'); window.__model.catch(() => {});
+window.__model = fetch('model/canta.bin?v=2'); window.__model.catch(() => {});
 window.__fit = (W, H) => { const v = Math.tan(Math.PI / 15), m = W <= 860 && H > 520, room = m ? (H - 404) / H * .95 : .6; return Math.max(27 / (2 * v * room), 38 / (2 * v * W / H * (m ? .9 : .56))); };
 </script>
 <style>
@@ -110,16 +110,16 @@ header,main{opacity:0}.in header,.in main{opacity:1;transition:opacity .45s ease
 .busy .name .hint{opacity:0}.busy #size{opacity:.62;pointer-events:none}.wide #size{opacity:.4;pointer-events:none}
 @media(max-width:860px){.views button{padding:0 11px}.sized .name h1,.sized .name .hint{opacity:0}.busy .name{opacity:0!important;pointer-events:none}}
 @media(prefers-reduced-motion:reduce){.sized #dims{transition-delay:0s}}
-.sized .name h1,.sized .name .hint{opacity:0}
+.sized .name h1,.sized .name .hint,.docked .name h1,.docked .name .hint{opacity:0}.docked [data-act]:not([data-act=valiz]):not(.dot),.docked [data-view],.docked #size{opacity:.4;pointer-events:none}
 </style>
 </head>
 <body>
 <main>
 <div id="stage"><canvas id="c" tabindex="0" role="img" aria-label="NASA U.S. PP çantanın döndürülebilen 3B modeli. Ok tuşlarıyla çevirin, artı ve eksi ile yakınlaşın."></canvas></div>
 <div id="dots">
- <button class="dot" data-act="ic" data-p="0,23.6,.9" data-n="0,.8,.6" aria-label="Fermuar gezsin, çanta açılsın"><i></i><b>Aç</b></button>
- <button class="dot" data-act="aski" data-p="15.2,15.75,4.25" data-n="1,0,.2" aria-label="Omuz askısı takılsın, sallansın, çıkarılsın"><i></i><b>Omuz askısı</b></button>
- <button class="dot" data-act="lastik" data-p="-.4,12.4,-8.4" data-n="0,0,-1" aria-label="Arkadaki lastik esnesin"><i></i><b>Lastik</b></button>
+ <button class="dot" data-act="ic" data-p="0,22.9,.9" data-n="0,.8,.6" aria-label="Fermuar gezsin, çanta açılsın"><i></i><b>Aç</b></button>
+ <button class="dot" data-act="aski" data-p="15.2,15.07,4.25" data-n="1,0,.2" aria-label="Omuz askısı takılsın, sallansın, çıkarılsın"><i></i><b>Omuz askısı</b></button>
+ <button class="dot" data-act="lastik" data-p="-.4,11.72,-8.4" data-n="0,0,-1" aria-label="Arkadaki lastik esnesin"><i></i><b>Lastik</b></button>
 </div>
 <div id="dims" aria-live="polite"><svg aria-hidden="true"><path/><path/><path/></svg><b></b><b></b><b></b></div>
 <div class="name"><h1>NASA U.S. PP Çanta</h1><p class="hint">Parlayan noktalara dokunun, sürükleyerek çevirin.</p>
@@ -134,7 +134,7 @@ header,main{opacity:0}.in header,.in main{opacity:1;transition:opacity .45s ease
  <div class="views" role="group" aria-label="Yakından bak"><button data-view="genel" aria-pressed="true">Ön</button><button data-view="arka" aria-pressed="false">Arka</button><button data-view="rozet" aria-pressed="false">Gövde</button><button data-view="alt" aria-pressed="false">Taban</button><button id="size" aria-pressed="false">Ölçüler</button></div>
 </div>
 </main>
-<script type="module" src="js/voyage.js?v=15"></script>
+<script type="module" src="js/voyage.js?v=16"></script>
 <script>document.fonts.load('600 20px Inter','aş').finally(() => document.body.classList.add('in'))</script>
 </body>
 </html>
